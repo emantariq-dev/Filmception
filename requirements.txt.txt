@@ -1,0 +1,18 @@
+# Transformers and PyTorch for DistilBERT
+transformers==4.36.2
+torch==2.2.0
+
+# Data processing
+numpy==1.25.2
+pandas==2.1.1
+nltk==3.8.1
+scikit-learn==1.3.2
+
+# Translation and Text-to-Speech
+deep-translator==1.11.1
+gTTS==2.3.2
+playsound==1.3.0
+
+# Visualization
+matplotlib==3.8.0
+seaborn==0.12.3
